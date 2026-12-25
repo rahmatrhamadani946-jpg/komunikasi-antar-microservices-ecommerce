@@ -1,0 +1,7 @@
+$ curl -X POST http://localhost:3002/products -d '{"name":"Headset","slug":"headset","price":250000,"stock":20,"createdBy":1}'
+HTTP 503  (waktu 0.638471 s)
+{
+  "statusCode": 503,
+  "message": "User Service sedang tidak tersedia"
+}
+

@@ -1,0 +1,8 @@
+$ curl -X POST http://localhost:3002/products -d '{"name":"Keyboard","slug":"keyboard","price":250000,"stock":20,"createdBy":99}'
+HTTP 404  (waktu 0.008635 s)
+{
+  "message": "User dengan ID 99 tidak ditemukan",
+  "error": "Not Found",
+  "statusCode": 404
+}
+

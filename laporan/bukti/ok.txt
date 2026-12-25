@@ -1,0 +1,16 @@
+$ curl -X POST http://localhost:3002/products -d '{"name":"Mouse","slug":"mouse","price":250000,"stock":20,"createdBy":1}'
+HTTP 201  (waktu 0.045316 s)
+{
+  "statusCode": 201,
+  "message": "Success",
+  "data": {
+    "id": 2,
+    "name": "Mouse",
+    "slug": "mouse",
+    "price": 250000,
+    "stock": 20,
+    "createdBy": 1
+  },
+  "timestamp": "2026-12-25T01:07:01.325Z"
+}
+

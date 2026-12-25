@@ -1,0 +1,16 @@
+$ curl -X POST http://localhost:3003/orders -d '{"productId":1,"quantity":2}'
+HTTP 201  (waktu 0.037425 s)
+{
+  "statusCode": 201,
+  "message": "Success",
+  "data": {
+    "id": "beb66f50-4d6c-4bc7-93b2-511b21341fd8",
+    "productId": 1,
+    "productName": "Laptop",
+    "quantity": 2,
+    "totalPrice": 30000000,
+    "createdAt": "2026-12-25T01:07:01.484Z"
+  },
+  "timestamp": "2026-12-25T01:07:01.484Z"
+}
+

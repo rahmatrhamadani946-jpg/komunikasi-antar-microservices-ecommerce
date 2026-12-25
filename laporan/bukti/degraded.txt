@@ -1,0 +1,19 @@
+$ curl -X GET http://localhost:3002/products/1
+HTTP 200  (waktu 0.614343 s)
+{
+  "statusCode": 200,
+  "message": "Success",
+  "data": {
+    "id": 1,
+    "name": "Laptop",
+    "slug": "laptop",
+    "price": 15000000,
+    "stock": 10,
+    "description": "Laptop gaming",
+    "createdBy": 1,
+    "creator": null,
+    "creatorSource": "unavailable"
+  },
+  "timestamp": "2026-12-25T01:07:04.269Z"
+}
+

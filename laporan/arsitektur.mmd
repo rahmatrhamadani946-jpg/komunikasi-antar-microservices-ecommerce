@@ -1,0 +1,7 @@
+flowchart TB
+  C([Klien]) -->|POST /orders| O[Order Service :3003]
+  C -->|/products, /health| P[Product Service :3002]
+  O -->|GET /products/:id/stock| P
+  O -->|POST /products/:id/reduce-stock| P
+  P -->|GET /users/:id| U[User Service :3001]
+  P -.->|fallback bila User Service gagal| K[(Cache user di memori)]

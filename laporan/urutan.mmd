@@ -1,0 +1,10 @@
+sequenceDiagram
+  participant C as Klien
+  participant O as Order Service
+  participant P as Product Service
+  C->>O: POST /orders
+  O->>P: GET /products/1/stock
+  P-->>O: 200 stok
+  O->>P: POST /products/1/reduce-stock (orderId)
+  P-->>O: 200 sisa stok
+  O-->>C: 201 order dibuat

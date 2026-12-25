@@ -1,0 +1,15 @@
+$ curl -X POST http://localhost:3003/orders -d '{"productId":99,"quantity":1}'
+HTTP 404  (waktu 0.008614 s)
+{
+  "statusCode": 404,
+  "message": "Produk dengan ID 99 tidak ditemukan"
+}
+
+$ curl -X POST http://localhost:3003/orders -d '{"productId":1,"quantity":100}'
+HTTP 409  (waktu 0.005649 s)
+{
+  "message": "Stok tidak mencukupi. Tersedia 8, diminta 100",
+  "error": "Conflict",
+  "statusCode": 409
+}
+
