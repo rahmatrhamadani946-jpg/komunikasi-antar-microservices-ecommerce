@@ -1,7 +1,0 @@
-$ curl -X POST http://localhost:3003/orders -d '{"productId":1,"quantity":1}'
-HTTP 503  (waktu 0.611888 s)
-{
-  "statusCode": 503,
-  "message": "Product Service sedang tidak tersedia"
-}
-

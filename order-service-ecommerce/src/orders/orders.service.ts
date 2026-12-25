@@ -45,7 +45,7 @@ export class OrdersService {
       quantity,
       totalPrice: product.price * quantity,
       createdAt: new Date(),
-    };
+  };
     this.orders.set(id, order);
     return order;
   }
