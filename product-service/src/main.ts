@@ -13,7 +13,8 @@ async function bootstrap() {
       forbidUnknownValues: true,
     }),
   );
-  await app.listen(3002);
-  console.log('User Service running on http://localhost:3002');
+  const port = Number(process.env.PORT ?? 3002);
+  await app.listen(port);
+  console.log(`Product Service running on http://localhost:${port}`);
 }
 await bootstrap();
